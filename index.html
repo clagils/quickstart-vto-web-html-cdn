@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vitraun VTO — HTML + CDN</title>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page__header">
+        <p class="page__eyebrow">Vitraun quickstart</p>
+        <h1 class="page__title">Virtual try-on on the PDP</h1>
+        <p class="page__description">
+          Plain HTML with <code>&lt;vitraun-vto&gt;</code> via jsDelivr. The widget calls
+          embed-init — you do not build the try-on URL manually.
+        </p>
+      </header>
+
+      <section class="product-card" aria-labelledby="product-name">
+        <h2 id="product-name" class="product-card__name">Sample product</h2>
+        <p class="product-card__price">$89.90</p>
+
+        <vitraun-vto></vitraun-vto>
+
+        <button
+          type="button"
+          id="btn-try-on"
+          class="try-on-button"
+          aria-label="Open virtual try-on"
+        >
+          Try on
+        </button>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
